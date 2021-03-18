@@ -5,6 +5,7 @@
 1. Aaron Riang Jose
 
    [[/images/Aaron.jpg | height = 400px]]
+I love video games, reading and sports. My favourite food is Laksa Sarawak, and Mee Kolok.
 1. Benjamin Arif Anak Johin
 
    [[/images/Benjamin.jpg | height = 400px]]
