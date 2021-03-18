@@ -10,6 +10,8 @@
 1. Benjamin Arif Anak Johin
 
    [[/images/Benjamin.jpg | height = 400px]]
+
+   I like girls.
 1. Emmanuel Ting Kwong Yong
 
    [[/images/Emmanuel.jpg | height = 400px]]
