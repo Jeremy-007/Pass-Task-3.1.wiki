@@ -20,7 +20,7 @@
 1. Jeremy Wong Jing Hui
 
    [[/images/Jeremy.jpg | height = 400px]]
-    I'm just a random human being that major in cybersecurity and I like to play sports and girls.
+   I'm just a random human being that likes girls and plays sports.
 ### **Title :**
 **Pac-Man**
 
