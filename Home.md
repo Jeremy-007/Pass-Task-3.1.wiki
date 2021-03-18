@@ -33,5 +33,6 @@ Pac-Man is a maze chase video game; the player controls the eponymous character 
 # **User Interface**
 
 # **Gameplay**
+Pac-man is a simple game, where players goal is to score as much as they can by eating small dots located all around the maze. Pac-man moves using the arrow key, and is able to move Up, Down, Left and Right, which will help Pac-man navigate through the maze. There will be 4 Energizers in each corners of the game, which are basically a larger dot, that Pac-man could eat. These Energizers turns the ghosts vulnerable for a couple of seconds, while running away from you. During this limited time period, Pac-man is able to eat the ghosts and return them to the monster bull pin.
 
 # **Assests**
