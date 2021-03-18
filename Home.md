@@ -5,7 +5,7 @@
 1. Aaron Riang Jose
 
    [[/images/Aaron.jpg | height = 400px]]
-1. Benjamin Arif Anak John
+1. Benjamin Arif Anak Johin
 
    [[/images/Benjamin.jpg | height = 400px]]
 1. Emmanuel Ting Kwong Yong
