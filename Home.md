@@ -16,6 +16,7 @@
 
    [[/images/Emmanuel.jpg | height = 400px]]
 
+   I like to play mobile games and reading. My favourite food is mushroom soup.
 1. Jeremy Wong Jing Hui
 
    [[/images/Jeremy.jpg | height = 400px]]
