@@ -1,4 +1,4 @@
-# **Welcome to the Pacman wiki!**
+# **Welcome to the Pac-Man wiki!**
 
 # **Team and Title Details**
 ### **Team Details :**
