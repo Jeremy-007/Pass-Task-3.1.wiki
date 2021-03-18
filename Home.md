@@ -3,9 +3,18 @@
 # **Team and Title Details**
 ### **Team Details :**
 1. Aaron Riang Jose
+
+   [[/images/Aaron.jpg | height = 400px]]
 1. Benjamin Arif Anak John
+
+   [[/images/Benjamin.jpg | height = 400px]]
 1. Emmanuel Ting Kwong Yong
+
+   [[/images/Emmanuel.jpg | height = 400px]]
+
 1. Jeremy Wong Jing Hui
+
+   [[/images/Jeremy.jpg | height = 400px]]
 
 ### **Title :**
 **Pac-Man**
