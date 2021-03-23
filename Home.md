@@ -4,6 +4,8 @@
 # **Content**
 1. [Team and Title Details](#team-and-title-details)
 2. [Overview of The Gameplay](#overview-of-the-gameplay)
+3. [Game Screen and Flows](#game-screen-and-flows)
+  3.1 [Game Flow](#game-flow)
 
 # **Team and Title Details**
 ### **Team Details :**
@@ -27,8 +29,7 @@
    [[/images/Jeremy.jpg | height = 400px]]
 
    I'm just a random human being that likes girls and plays sports.
-### **Title :**
-**Pac-Man**
+
 
 # **Overview of The Gameplay**
 Pac-Man is a maze chase video game; the player controls the eponymous character through an enclosed maze. The objective of the game is to eat all of the dots placed in the maze while avoiding four colored ghosts — Blinky (red), Pinky (pink), Inky (cyan), and Clyde (orange) — that pursue him. When all of the dots are eaten, the player advances to the next level. If Pac-Man makes contact with a ghost, he will lose a life; the game ends when all lives are lost.
