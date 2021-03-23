@@ -90,7 +90,7 @@ Monsters:
 [[/images/Inky.png]]
 
 
-# **Assests**
+# **Assets**
 1. Pac-man Texture.
 2. Main Menu Effects.
 3. Eating Effects.
