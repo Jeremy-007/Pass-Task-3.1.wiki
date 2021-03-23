@@ -58,8 +58,21 @@ A game over will appear when the user used up the life. The game will redirect t
 * Scores - By consuming each dot the player will get 10 points including big and small dots. Also, when consuming the fruit the player can get 100 points. On the other hand, when the player consume ghosts, the player will get 200 points for the first, 400 for the second, 800 for the third and 1600 for the fourth. The score will keep counting until the player has no life left.
 * Sounds - There is starting music, gaming music and ending music. Whenever the game start, the starting music will be played. During the game, there will have different sound effects played such as when the ghosts are near the player a tense music will be played. Lastly, when the player has been eaten sad ending music will be played.
 * Ending - Game Over will show on the screen and the highscore will be shown on top of the map.
-# **Gameplay** 
-Pac-man is a simple game where players' goal is to score as much as possible by eating small dots located all around the maze. Each bead will grant 10 points and 240 points in total. Pac-man moves using the arrow key and can move Up, Down, Left, and Right, which will help Pac-man navigate through the maze. There will be 4 Energizers in each corner of the game, a larger dot that Pac-man could eat. These Energizers turn the ghosts vulnerable for a couple of seconds while running away from you. During this limited time, Pac-man can eat the ghosts and return them to the monster bull pin. Eating these monsters can also grant points. There are 14600 possible points that players could collect at a level. By eating the cherry, players gain bonus points, and these points will increase progressively by each level. The level will grow by gobbling up some fruits. 
+# **Gameplay**
+Before the game start:
+* Players will choose a character
+ - Pac-man
+ - Ms. Pac-man
+ - Cookie-man
+
+Game Objective: 
+Pac-man is a simple game where players' goal is to score as much as possible by eating small dots located all around the maze. Each bead will grant 10 points and 240 points in total. 
+
+Instructions: 
+Pac-man moves using the arrow key and can move Up, Down, Left, and Right, which will help Pac-man navigate through the maze. There will be 4 Energizers in each corner of the game, a larger dot that Pac-man could eat. These Energizers turn the ghosts vulnerable for a couple of seconds while running away from you. During this limited time, Pac-man can eat the ghosts and return them to the monster bull pin. Eating these monsters can also grant points. There are 14600 possible points that players could collect at a level. By eating the cherry, players gain bonus points, and these points will increase progressively by each level. The level will grow by gobbling up some fruits. 
+
+Monsters:
+
 
 # **Assests**
 1. Pac-man Texture.
