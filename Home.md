@@ -3,6 +3,7 @@
 
 # **Content**
 1. [Team and Title Details](#team-and-title-details)
+2. [Overview of The Gameplay](#overview-of-the-gameplay)
 
 # **Team and Title Details**
 ### **Team Details :**
