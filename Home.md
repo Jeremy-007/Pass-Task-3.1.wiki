@@ -1,5 +1,9 @@
 # **Welcome to the Pac-Man wiki!**
   [[/images/pac-man logo.png | width = 500px]]
+
+# **Content**
+1. [Team and Title Details](*team-and-title-details)
+
 # **Team and Title Details**
 ### **Team Details :**
 1. Aaron Riang Jose
