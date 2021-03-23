@@ -2,15 +2,15 @@
   [[/images/pac-man logo.png | width = 500px]]
 
 # **Content**
-1  [Team and Title Details](#team-and-title-details)
-2  [Overview of The Gameplay](#overview-of-the-gameplay)
-3  [Game Screen and Flows](#game-screen-and-flows) <br>
+1.  [Team and Title Details](#team-and-title-details)
+2.  [Overview of The Gameplay](#overview-of-the-gameplay)
+3.  [Game Screen and Flows](#game-screen-and-flows) <br>
 3.1 [Game Flow](#game-flow) <br>
 3.2 [Character Selection Screen](#character-selection-screen) <br>
 3.3 [Main Menu Screen](#main-menu-screen) <br>
 3.4 [Game Screen](#game-screen) <br>
 3.5 [End Screen](#end-screen)
-4  [User Interface](#user-interface) 
+4.  [User Interface](#user-interface) 
 
 # **Team and Title Details**
 ### **Team Details :**
