@@ -49,7 +49,7 @@ The game screen consists of the user character, enemies, score, high score, life
 
 A game over will appear when the user used up the life. The game will redirect the user back to the character selection after the win or lose the game.
 # **User Interface**
-
+* Starting - The starting screen for 
 
 # **Gameplay**
 Pac-man is a simple game where players' goal is to score as much as possible by eating small dots located all around the maze. Each bead will grant 10 points and 240 points in total. Pac-man moves using the arrow key and can move Up, Down, Left, and Right, which will help Pac-man navigate through the maze. There will be 4 Energizers in each corner of the game, a larger dot that Pac-man could eat. These Energizers turn the ghosts vulnerable for a couple of seconds while running away from you. During this limited time, Pac-man can eat the ghosts and return them to the monster bull pin. Eating these monsters can also grant points. There are 14600 possible points that players could collect at a level. By eating the cherry, players gain bonus points, and these points will increase progressively by each level. The level will grow by gobbling up some fruits. 
