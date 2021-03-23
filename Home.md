@@ -4,7 +4,7 @@
 # **Content**
 1. [Team and Title Details](#team-and-title-details)
 2. [Overview of The Gameplay](#overview-of-the-gameplay)
-3. [Game Screen and Flows](#game-screen-and-flows) 
+3. [Game Screen and Flows](#game-screen-and-flows) <br>
         3.1 [Game Flow](#game-flow) 
         3.2 [Character Selection Screen](#character-selection-screen)
         3.3 [Main Menu Screen](#main-menu-screen) 
