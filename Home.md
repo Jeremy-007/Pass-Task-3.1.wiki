@@ -11,6 +11,8 @@
 3.4 [Game Screen](#game-screen) <br>
 3.5 [End Screen](#end-screen)
 4.  [User Interface](#user-interface) 
+5.  [Gameplay](#gameplay)
+6.  [Assets](#assets)
 
 # **Team and Title Details**
 ### **Team Details :**
