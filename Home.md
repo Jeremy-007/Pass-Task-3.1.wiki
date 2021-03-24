@@ -103,15 +103,15 @@ Monsters:
 
 # **Assets**
 1. Pac-man Texture.
-2. Main Menu Effects.
-3. Eating Effects.
-4. Game Over Effects.
+2. Main Menu Music & Sound Effects.
+3. Eating Sound Effects.
+4. Game Over Sound Effects.
 5. Ms. Pac-man Texture.
 6. Blinky Texture.
 7. Pinky Texture.
 8. Inky Texture.
-9. Sue Texture.
+9. Clyde Texture.
 10. Berry Texture.
-11. Energizer Effects.
-12. Eaten Ghost Effects.
+11. Energizer Sound Effects.
+12. Eaten Ghost Sound Effects.
 13. Cookie-man Texture.
