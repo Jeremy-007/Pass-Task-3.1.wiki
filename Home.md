@@ -94,9 +94,11 @@ Monsters:
 [[/images/Inky_ghost.png | height = 200px]]
 
 3. Clyde
+
 [[/images/Yellow_Ghost.png | height = 200px]]
 
 4. Pinky
+
 [[/images/Pink_Ghost.png | height = 200px]]
 
 # **Assets**
