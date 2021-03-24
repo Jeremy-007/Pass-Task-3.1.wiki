@@ -74,9 +74,9 @@ A game over will appear when the user used up the life. The game will redirect t
 # **Gameplay**
 Before the game start:
 * Players will choose a character
- - Pac-man [[/images/bruh.JPG | height = 52px]]
- - Ms. Pac-man [[/images/bruhhh.JPG | height = 52px]]
- - Cookie-man [[/images/bruhh.JPG | height = 52px]]
+ - Pac-man [[/images/bruh.png | height = 52px]]
+ - Ms. Pac-man [[/images/bruhhh.png | height = 52px]]
+ - Cookie-man [[/images/bruhh.png | height = 52px]]
 
 Game Objective: 
 Pac-man is a simple game where players' goal is to score as much as possible by eating small dots located all around the maze. Each bead will grant 10 points and 240 points in total. 
