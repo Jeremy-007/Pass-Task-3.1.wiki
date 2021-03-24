@@ -5,11 +5,11 @@
 1.  [Team and Title Details](#1-team-and-title-details)
 2.  [Overview of The Gameplay](#2-overview-of-the-gameplay)
 3.  [Game Screen and Flows](#3-game-screen-and-flows) <br>
-3.1 [Game Flow](#game-flow) <br>
-3.2 [Character Selection Screen](#character-selection-screen) <br>
-3.3 [Main Menu Screen](#main-menu-screen) <br>
-3.4 [Game Screen](#game-screen) <br>
-3.5 [End Screen](#end-screen)
+3.1 [Game Flow](#31-game-flow) <br>
+3.2 [Character Selection Screen](#32-character-selection-screen) <br>
+3.3 [Main Menu Screen](#33-main-menu-screen) <br>
+3.4 [Game Screen](#34-game-screen) <br>
+3.5 [End Screen](#35-end-screen)
 4.  [User Interface](#4-user-interface) 
 5.  [Gameplay](#5-gameplay)
 6.  [Assets](#6-assets)
@@ -42,35 +42,35 @@
 Pac-Man is a maze chase video game; the player controls the eponymous character through an enclosed maze. The objective of the game is to eat all of the dots placed in the maze while avoiding four colored ghosts — Blinky (red), Pinky (pink), Inky (cyan), and Clyde (orange) — that pursue him. When all of the dots are eaten, the player advances to the next level. If Pac-Man makes contact with a ghost, he will lose a life; the game ends when all lives are lost.
 
 # **3. Game Screen and Flows**
-## **Game Flow**
+## **3.1 Game Flow**
 [[/images/gameflow.png]]
 
-## **Character Selection Screen**
+## **3.2 Character Selection Screen**
 [[/images/cha_sel.JPG | height = 500px]]
 
 The character selection will prompt the user to choose between PAC-MAN, MS PAC-MAN, and COOKIE-MAN to play the game. Learn option is to enter the screen that will teach the user the basics of the Pac-man game. 
 
-## **Main Menu Screen**
+## **3.3 Main Menu Screen**
 [[/images/Main.JPG | height = 500px]]
 
 After the user selects the character, they will see six options in the main menu, and the sound effect starts. The "Play" option is to enter the gameplay itself. The "Play turbo" option is to enter the gameplay itself with the Pac-man to move faster. The "Practice "option is to choose the game level and practice to play. "Cutscenes" is to enter an option that shows some interesting scenes for Pac-man. The "About" option is to enter the screen that shows the game's information and its creator. "Back" is to quit to the character selection screen. Each option has the same sound effects.
 
-## **Game Screen**
+## **3.4 Game Screen**
 [[/images/Play.JPG | height = 500px]]
 
 The game screen consists of the user character, enemies, score, high score, life, bead and berry. The score and high score shown at the top of the screen. The life and the berry ate shown at the bottom of the screen.
 
-## **End Screen**
+## **3.5 End Screen**
 [[/images/go.JPG | height = 500px]]
 
 A game over will appear when the user used up the life. The game will redirect the user back to the character selection after the win or lose the game.
 # **4. User Interface**
-*  Starting - The starting screen for Pac-man is the Character Selection Screen. After the player chooses their character they will move to the Main Menu Screen. The player chooses a different mode to start(Play, Play Turbo and Practice).
+*  Starting - The starting screen for Pac-man is the Character Selection Screen. After the player chooses their character they will move to the Main Menu Screen. The player chooses a different mode to start(Play, Play Turbo, and Practice).
 * Gaming - The player is spawned in a fixed position in the map which is a maze and the objective of the player is to eat all the dots in the maze. There will be big dot which is a special dot which will make player can eat ghosts in a short period of time. The player only has three lives in a game except when you get 10000 points, player can get a extra life. After consuming all the dots in the map, the player will move to the next round.
 * Level - The difficulty of will increase for each round the player completed. As the difficulty increase, the speed for ghosts and also the period of time for the player to eat the ghosts also decrease. It will become harder for the player to consume all the dots in the maze.
-* Scores - By consuming each dot the player will get 10 points including big and small dots. Also, when consuming the fruit the player can get 100 points. On the other hand, when the player consume ghosts, the player will get 200 points for the first, 400 for the second, 800 for the third and 1600 for the fourth. The score will keep counting until the player has no life left.
-* Sounds - There is starting music, gaming music and ending music. Whenever the game start, the starting music will be played. During the game, there will have different sound effects played such as when the ghosts are near the player a tense music will be played. Lastly, when the player has been eaten sad ending music will be played.
-* Ending - Game Over will show on the screen and the highscore will be shown on top of the map.
+* Scores - By consuming each dot the player will get 10 points including big and small dots. Also, when consuming the fruit the player can get 100 points. On the other hand, when the player consumes ghosts, the player will get 200 points for the first, 400 for the second, 800 for the third, and 1600 for the fourth. The score will keep counting until the player has no life left.
+* Sounds - There is starting music, gaming music, and ending music. Whenever the game start, the starting music will be played. During the game, there will have different sound effects played such as when the ghosts are near the player a piece of tense music will be played. Lastly, when the player has been eaten sad ending music will be played.
+* Ending - Game Over will show on the screen and the high score will be shown on top of the map.
 # **5. Gameplay**
 Before the game start:
 * Players will choose a character
