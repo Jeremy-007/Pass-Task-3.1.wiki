@@ -43,7 +43,7 @@ Pac-Man is a maze chase video game; the player controls the eponymous character 
 
 # **3. Game Screen and Flows**
 ## **3.1 Game Flow**
-[[/images/gameflow.png]]
+[[/images/Gamefloww.png]]
 
 ## **3.2 Character Selection Screen**
 [[/images/cha_sel.JPG | height = 500px]]
