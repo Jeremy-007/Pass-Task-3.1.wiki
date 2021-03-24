@@ -72,34 +72,34 @@ A game over will appear when the user used up the life. The game will redirect t
 * Sounds - There is starting music, gaming music, and ending music. Whenever the game start, the starting music will be played. During the game, there will have different sound effects played such as when the ghosts are near the player a piece of tense music will be played. Lastly, when the player has been eaten sad ending music will be played.
 * Ending - Game Over will show on the screen and the high score will be shown on top of the map.
 # **5. Gameplay**
-Before the game start:
-* Players will choose a character
- - Pac-man [[/images/bruh.png | height = 52px]]
- - Ms. Pac-man [[/images/bruhhh.png | height = 52px]]
- - Cookie-man [[/images/bruhh.png | height = 52px]]
+1. Before the game start:
+   * Players will choose a character
+     - Pac-man [[/images/bruh.png | height = 52px]]
+     - Ms. Pac-man [[/images/bruhhh.png | height = 52px]]
+     - Cookie-man [[/images/bruhh.png | height = 52px]]
 
-Game Objective: 
+1. Game Objective: 
 Pac-man is a simple game where players' goal is to score as much as possible by eating small dots located all around the maze. Each bead will grant 10 points and 240 points in total. 
 
-Instructions: 
+1. Instructions: 
 Pac-man moves using the arrow key and can move Up, Down, Left, and Right, which will help Pac-man navigate through the maze. There will be 4 Energizers in each corner of the game, a larger dot that Pac-man could eat. These Energizers turn the ghosts vulnerable for a couple of seconds while running away from you. During this limited time, Pac-man can eat the ghosts and return them to the monster bull pin. Eating these monsters can also grant points. There are 14600 possible points that players could collect at a level. By eating the cherry, players gain bonus points, and these points will increase progressively by each level. The level will grow by gobbling up some fruits. 
 
-Monsters:
-1. Blinky
+1. Monsters:
+   1. Blinky
 
-[[/images/Blinky_Ghost.png | height = 200px]]
+   [[/images/Blinky_Ghost.png | height = 200px]]
 
-2. Inky
+   2. Inky
 
-[[/images/Inky_ghost.png | height = 200px]]
+   [[/images/Inky_ghost.png | height = 200px]]
 
-3. Clyde
+   3. Clyde
 
-[[/images/Yellow_Ghost.png | height = 200px]]
+   [[/images/Yellow_Ghost.png | height = 200px]]
 
-4. Pinky
+   4. Pinky
 
-[[/images/Pink_Ghost.png | height = 200px]]
+   [[/images/Pink_Ghost.png | height = 200px]]
 
 # **6. Assets**
 1. Pac-man Texture.
