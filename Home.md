@@ -87,8 +87,17 @@ Pac-man moves using the arrow key and can move Up, Down, Left, and Right, which 
 Monsters:
 1. Blinky
 
-[[/images/Blinky_Ghost.png]]
+[[/images/Blinky_Ghost.png | height = 200px]]
 
+2. Inky
+
+[[/images/Inky_ghost.png | height = 200px]]
+
+3. Clyde
+[[/images/Yellow_Ghost.png | height = 200px]]
+
+4. Pinky
+[[/images/Pink_Ghost.png | height = 200px]]
 
 # **Assets**
 1. Pac-man Texture.
