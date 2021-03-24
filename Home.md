@@ -1,5 +1,19 @@
 # **Welcome to the Pac-Man wiki!**
   [[/images/pac-man logo.png | width = 500px]]
+
+# **Content**
+1.  [Team and Title Details](#team-and-title-details)
+2.  [Overview of The Gameplay](#overview-of-the-gameplay)
+3.  [Game Screen and Flows](#game-screen-and-flows) <br>
+3.1 [Game Flow](#game-flow) <br>
+3.2 [Character Selection Screen](#character-selection-screen) <br>
+3.3 [Main Menu Screen](#main-menu-screen) <br>
+3.4 [Game Screen](#game-screen) <br>
+3.5 [End Screen](#end-screen)
+4.  [User Interface](#user-interface) 
+5.  [Gameplay](#gameplay)
+6.  [Assets](#assets)
+
 # **Team and Title Details**
 ### **Team Details :**
 1. Aaron Riang Jose
@@ -22,8 +36,7 @@
    [[/images/Jeremy.jpg | height = 400px]]
 
    I'm just a random human being that likes girls and plays sports.
-### **Title :**
-**Pac-Man**
+
 
 # **Overview of The Gameplay**
 Pac-Man is a maze chase video game; the player controls the eponymous character through an enclosed maze. The objective of the game is to eat all of the dots placed in the maze while avoiding four colored ghosts — Blinky (red), Pinky (pink), Inky (cyan), and Clyde (orange) — that pursue him. When all of the dots are eaten, the player advances to the next level. If Pac-Man makes contact with a ghost, he will lose a life; the game ends when all lives are lost.
@@ -72,9 +85,12 @@ Instructions:
 Pac-man moves using the arrow key and can move Up, Down, Left, and Right, which will help Pac-man navigate through the maze. There will be 4 Energizers in each corner of the game, a larger dot that Pac-man could eat. These Energizers turn the ghosts vulnerable for a couple of seconds while running away from you. During this limited time, Pac-man can eat the ghosts and return them to the monster bull pin. Eating these monsters can also grant points. There are 14600 possible points that players could collect at a level. By eating the cherry, players gain bonus points, and these points will increase progressively by each level. The level will grow by gobbling up some fruits. 
 
 Monsters:
+1. Blinky
+
+[[/images/Yellow_Ghost.png]]
 
 
-# **Assests**
+# **Assets**
 1. Pac-man Texture.
 2. Main Menu Effects.
 3. Eating Effects.
