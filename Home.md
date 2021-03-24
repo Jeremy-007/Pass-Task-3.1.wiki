@@ -60,7 +60,7 @@ After the user selects the character, they will see six options in the main menu
 
 The game screen consists of the user character, enemies, score, high score, life, bead and berry. The score and high score shown at the top of the screen. The life and the berry ate shown at the bottom of the screen.
 
-## *End Screen*
+## **End Screen**
 [[/images/go.JPG | height = 500px]]
 
 A game over will appear when the user used up the life. The game will redirect the user back to the character selection after the win or lose the game.
