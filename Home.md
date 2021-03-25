@@ -53,7 +53,7 @@ The character selection screen will prompt the user to choose between PAC-MAN, M
 ## **3.3 Main Menu Screen**
 [[/images/Main.JPG | height = 500px]]
 
-After the user selects the character, they will see six options in the main menu, and the sound effect starts. The "Play" option is to enter the gameplay itself. The "Play turbo" option is to enter the gameplay itself with the Pac-man to move faster. The "Practice "option is to choose the game level and practice to play. "Cutscenes" is to enter an option that shows some interesting scenes for Pac-man. The "About" option is to enter the screen that shows the game's information and its creator. The "Back" option is to quit from the game screen to the character selection screen. Each option will produce the sound effects after been selected.
+After the user selects the character, they will see six options in the main menu, and the sound effect starts. The "Play" option is to enter the gameplay itself. The "Play Turbo" option is to enter the gameplay itself with the Pac-man to move faster. The "Practice "option is to choose the game level and practice to play. "Cutscenes" is to enter an option that shows some interesting scenes for Pac-man. The "About" option is to enter the screen that shows the game's information and its creator. The "Back" option is to quit from the game screen to the character selection screen. Each option will produce the sound effects after been selected.
 
 ## **3.4 Game Screen**
 [[/images/Play.JPG | height = 500px]]
